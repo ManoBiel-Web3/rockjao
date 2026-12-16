@@ -1,0 +1,51 @@
+:root {
+  /* Console de Estúdio — Superfícies foscas e metálicas */
+  --bg-base: #0b0d10;
+  --bg-surface: #12161d;
+  --bg-elevated: #1a202a;
+  --bg-recessed: #080a0d;
+  --bg-hover: #222a37;
+
+  /* Bordas táteis e divisores */
+  --border-subtle: #262f3d;
+  --border-strong: #354154;
+
+  /* Tipografia e contraste */
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  /* Destaque Valvulado (Âmbar) & Estados */
+  --accent-amber: #f59e0b;
+  --accent-amber-hover: #d97706;
+  --accent-amber-soft: rgba(245, 158, 11, 0.14);
+  --success: #22c55e;
+  --success-soft: rgba(34, 197, 94, 0.14);
+  --danger: #ef4444;
+  --danger-soft: rgba(239, 68, 68, 0.14);
+  --info: #0ea5e9;
+  --info-soft: rgba(14, 165, 233, 0.14);
+
+  /* Cores das 6 cordas (da 1ª aguda à 6ª grave) */
+  --string-1: #ec4899; /* e aguda */
+  --string-2: #22c55e; /* B */
+  --string-3: #f97316; /* G */
+  --string-4: #0ea5e9; /* D */
+  --string-5: #eab308; /* A */
+  --string-6: #ef4444; /* E grave */
+
+  /* Fontes */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Raios e sombras */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-console: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --shadow-inset: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+
+  /* Layout */
+  --topbar-height: 56px;
+}

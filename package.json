@@ -1,0 +1,22 @@
+{
+  "name": "rockjao",
+  "version": "0.1.0",
+  "private": true,
+  "description": "RockJão — Treinador de guitarra 3D open-source estilo Rocksmith no navegador com entrada por microfone",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@coderline/alphatab": "^1.9.0",
+    "@tonejs/midi": "^2.0.28"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}
